@@ -10,6 +10,10 @@ This portfolio entry describes professional project experience in analyzing medi
 
 The accompanying image is a newly created illustration to communicate the project theme. It is not a capture of the company's system, and it does not show real medical records or recommendations.
 
+![Synthetic clinician dashboard concept; not an original product screenshot](screenshots/medical-history-dashboard.png)
+
+This second visual is a synthetic clinician-dashboard concept. It contains no real patient data, clinical output, or product interface.
+
 ## Scope and confidentiality
 
 - No source code, employer identity, proprietary interface, patient data, or clinical outputs are published here.
